@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/upholstery-and-sofa-cleaning-uae-2/sitemap.xml
